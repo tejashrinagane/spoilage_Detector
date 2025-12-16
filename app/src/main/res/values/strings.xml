@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Smart Food Spoilage Detector</string>
+    <string name="app_title">SMART FOOD\nSPOILAGE\nDETECTOR</string>
+    <string name="logo_desc">App logo</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="login">LOGIN</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="new_here_register">New here? Register</string>
+    <string name="toggle_pwd">Toggle password visibility</string>
+</resources>

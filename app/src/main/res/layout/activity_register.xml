@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="30dp">
+
+        <!-- APP LOGO -->
+
+        <!-- APP TITLE -->
+
+        <ImageView
+            android:id="@+id/logo"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:layout_marginTop="40dp"
+            android:contentDescription="App Logo"
+            android:src="@drawable/img" />
+
+        <!-- Full Name -->
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="56dp"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:text="SMART FOOD\nSPOILAGE DETECTOR"
+            android:textAlignment="center"
+            android:textColor="@color/textPrimary"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/fullName"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="50dp"
+            android:background="@drawable/edittext_bg"
+            android:hint="Full Name"
+            android:padding="15dp"
+            android:textColor="#000"
+            android:textColorHint="#7A7A7A" />
+
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/edittext_bg"
+            android:hint="Email"
+            android:padding="15dp"
+            android:inputType="textEmailAddress"
+            android:textColor="#000"
+            android:textColorHint="#7A7A7A" />
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/edittext_bg"
+            android:hint="Password"
+            android:padding="15dp"
+            android:inputType="textPassword"
+            android:drawableEnd="@drawable/ic_visibility"
+            android:textColor="#000"
+            android:textColorHint="#7A7A7A" />
+
+        <!-- Register Button -->
+        <Button
+            android:id="@+id/registerBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="30dp"
+            android:text="REGISTER"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/rounded_button"
+            android:gravity="center" />
+
+        <!-- Login link -->
+        <TextView
+            android:id="@+id/loginText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Have an account? Login"
+            android:layout_marginTop="20dp"
+            android:textColor="#144D53"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+
+</ScrollView>

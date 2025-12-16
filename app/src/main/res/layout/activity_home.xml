@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- MAIN CONTENT CENTER -->
+    <LinearLayout
+        android:id="@+id/centerContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:background="@color/background"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- LOGO -->
+
+        <!-- TITLE -->
+        <ImageView
+            android:id="@+id/appLogo"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:contentDescription="Logo"
+            android:src="@drawable/img" />
+
+        <TextView
+            android:layout_width="165dp"
+            android:layout_height="92dp"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="SMART FOOD\nSPOILAGE\nDETECTOR"
+            android:textColor="@color/textPrimary"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <!-- CHECK FOOD BUTTON -->
+        <Button
+            android:id="@+id/checkFoodBtn"
+            android:layout_width="250dp"
+            android:layout_height="55dp"
+            android:layout_marginTop="30dp"
+            android:background="@drawable/rounded_button"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="CHECK FOOD"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+    <!-- BOTTOM NAV BAR -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:background="#FAF4EE">
+
+        <!-- HISTORY -->
+        <LinearLayout
+            android:id="@+id/historySection"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@color/background">
+
+            <ImageView
+                android:id="@+id/historyIcon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_history" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="HISTORY"
+                android:textColor="#144D53"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- ALERTS -->
+        <LinearLayout
+            android:id="@+id/alertsSection"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:background="@color/background">
+
+            <ImageView
+                android:id="@+id/alertsIcon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:src="@drawable/ic_alert" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ALERTS"
+                android:textColor="#144D53"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</RelativeLayout>
